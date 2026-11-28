@@ -6,8 +6,6 @@ dist/
 build/
 
 # Environment files and credentials
-.env
-.env.*
 !.env.example
 
 # Logs and databases
@@ -16,7 +14,7 @@ build/
 
 # OS and IDE files
 .DS_Store
-.vscode/
 .idea/
 
 /frontend/.next
+config.bat
